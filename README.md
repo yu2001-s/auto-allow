@@ -39,3 +39,7 @@ claude plugin install auto-allow --marketplace yu2001-s/auto-allow
 ```
 
 In the desktop app, where `/plugin` does not run: click + next to the prompt box, then Plugins. Choose Add marketplace with `yu2001-s/auto-allow`, then Add plugin.
+
+## License
+
+MIT + NO CLAUDE License (MITNC-1.0). See [LICENSE](LICENSE).
